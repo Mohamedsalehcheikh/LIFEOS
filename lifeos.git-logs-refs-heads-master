@@ -1,0 +1,2 @@
+0000000000000000000000000000000000000000 d4eeba24636b9fb032b28f07d7340c63147d5042 LifeOS Build <lifeos@example.invalid> 1797714016 +0100	commit (initial): docs: PLAN, DECISIONS, METRICS, LIMITATIONS, CLAUDE.md, README
+d4eeba24636b9fb032b28f07d7340c63147d5042 cd4f114f5299c02968223e09e0e76912662bc6c7 LifeOS Build <lifeos@example.invalid> 1797714017 +0100	commit: feat(sleep): engine core — time, stats, 14-day program, adherence/hold/re-plan + 55 tests

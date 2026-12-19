@@ -1,0 +1,17 @@
+{
+  "name": "lifeos",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "LifeOS — Arabic-first (RTL), local-first personal life-management PWA. Currently: verified pure-logic core (sleep engine). UI scaffold pending package installs.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test \"src/**/*.test.ts\"",
+    "check": "npm run typecheck && npm run test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": ">=5.6.0"
+  }
+}
